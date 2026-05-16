@@ -57,7 +57,7 @@ export default function Navbar() {
 
         <div className="hidden items-center gap-3 lg:flex">
           <Input placeholder="Search" className="h-10 rounded-lg shadow-sm" />
-          <Button asChild className="h-10 rounded-lg px-4 shadow-sm bg-blue-700 hover:bg-blue-800!">
+          <Button asChild className="h-10 rounded-lg px-4 shadow-sm">
             <Link href="#admission">Admission</Link>
           </Button>
         </div>

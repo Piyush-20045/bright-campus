@@ -1,17 +1,23 @@
-"use client"
+"use client";
 
-import Link from "next/link"
-import Image from "next/image"
-import { motion } from "framer-motion"
-import { ArrowRight, BookOpen, GraduationCap, Sparkles, Users } from "lucide-react"
+import Link from "next/link";
+import Image from "next/image";
+import { motion } from "framer-motion";
+import {
+  ArrowRight,
+  BookOpen,
+  GraduationCap,
+  Sparkles,
+  Users,
+} from "lucide-react";
 
-import { Button } from "@/components/ui/button"
+import { Button } from "@/components/ui/button";
 
 const stats = [
   { value: "12k+", label: "Active students" },
   { value: "94%", label: "Career placement" },
   { value: "80+", label: "Degree programs" },
-]
+];
 
 export default function Hero() {
   return (
@@ -44,7 +50,10 @@ export default function Hero() {
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <Button asChild className="h-11 rounded-lg px-5 text-sm shadow-lg shadow-zinc-950/10">
+            <Button
+              asChild
+              className="h-11 rounded-lg px-5 text-sm shadow-lg shadow-zinc-950/10"
+            >
               <Link href="#apply">
                 Apply Now
                 <ArrowRight className="size-4" />
@@ -81,7 +90,7 @@ export default function Hero() {
         >
           <div className="absolute -inset-4 -z-10 rounded-[2rem] bg-linear-to-br from-teal-200/70 via-indigo-200/60 to-amber-100/70 blur-2xl" />
           <div className="relative overflow-hidden rounded-[1.5rem] border border-white/80 bg-white shadow-2xl shadow-zinc-950/15">
-            <div className="relative aspect-[4/5] sm:aspect-[5/4] lg:aspect-[4/5]">
+            <div className="relative aspect-4/5 sm:aspect-5/4 lg:aspect-4/5">
               <Image
                 src="/hero/1.avif"
                 alt="Students walking together on a university campus"
@@ -93,7 +102,7 @@ export default function Hero() {
             </div>
           </div>
 
-          <div className="absolute -left-2 top-8 max-w-[13rem] rounded-xl border border-white/80 bg-white/90 p-4 shadow-xl shadow-zinc-950/10 backdrop-blur sm:-left-6">
+          <div className="absolute -left-2 top-8 max-w-52 rounded-xl border border-white/80 bg-white/90 p-4 shadow-xl shadow-zinc-950/10 backdrop-blur sm:-left-6">
             <div className="flex items-center gap-3">
               <span className="flex size-10 items-center justify-center rounded-lg bg-indigo-50 text-indigo-700">
                 <GraduationCap className="size-5" />
@@ -105,13 +114,15 @@ export default function Hero() {
             </div>
           </div>
 
-          <div className="absolute -right-2 bottom-24 max-w-[14rem] rounded-xl border border-white/80 bg-white/90 p-4 shadow-xl shadow-zinc-950/10 backdrop-blur sm:-right-6">
+          <div className="absolute -right-2 bottom-24 max-w-56 rounded-xl border border-white/80 bg-white/90 p-4 shadow-xl shadow-zinc-950/10 backdrop-blur sm:-right-6">
             <div className="mb-3 flex items-center justify-between gap-4">
               <div className="flex items-center gap-2">
                 <span className="flex size-8 items-center justify-center rounded-lg bg-teal-50 text-teal-700">
                   <BookOpen className="size-4" />
                 </span>
-                <p className="text-sm font-semibold text-zinc-950">Research labs</p>
+                <p className="text-sm font-semibold text-zinc-950">
+                  Research labs
+                </p>
               </div>
               <p className="text-sm font-bold text-teal-700">42</p>
             </div>
@@ -125,12 +136,16 @@ export default function Hero() {
               <Users className="size-5" />
             </span>
             <div>
-              <p className="text-sm font-semibold">A connected student community</p>
-              <p className="text-xs text-white/65">180+ clubs, teams, and academic cohorts</p>
+              <p className="text-sm font-semibold">
+                A connected student community
+              </p>
+              <p className="text-xs text-white/65">
+                180+ clubs, teams, and academic cohorts
+              </p>
             </div>
           </div>
         </motion.div>
       </div>
     </section>
-  )
+  );
 }

@@ -4,6 +4,7 @@ import AboutSection from "@/components/sections/about";
 import ProgrammesSection from "@/components/sections/programmes";
 import Testimonials from "@/components/sections/testimonials";
 import CTASection from "@/components/sections/cta";
+import Footer from "@/components/layouts/footer";
 
 export default function Home() {
   return (
@@ -14,6 +15,7 @@ export default function Home() {
       <ProgrammesSection />
       <Testimonials />
       <CTASection />
+      <Footer />
     </>
   );
 }

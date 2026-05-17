@@ -41,13 +41,13 @@ export default function ProgrammesSection() {
                 </div>
 
                 <div
-                  className={`bg-linear-to-r ${programme.color} p-5 text-white`}
+                  className={`bg-linear-to-br from-blue-100 to-neutral-100 text-neutral-950 p-5`}
                 >
-                  <div className="mb-4 flex size-11 items-center justify-center rounded-xl bg-white/15">
+                  <div className="mb-4 flex size-11 items-center justify-center rounded-xl bg-black/15">
                     <Icon className="size-5" />
                   </div>
                   <h3 className="text-xl font-semibold">{programme.title}</h3>
-                  <p className="mt-2 text-sm leading-6 text-white/85">
+                  <p className="mt-2 text-sm leading-6 text-black/85">
                     {programme.description}
                   </p>
                 </div>
@@ -58,8 +58,8 @@ export default function ProgrammesSection() {
 
         <div className="mt-10 flex justify-center">
           <Button asChild className="h-11 rounded-lg px-5 shadow-sm">
-            <Link href="#admission">
-              Start Admission
+            <Link href="#programmes">
+              View all the programmes
               <ArrowRight className="size-4" />
             </Link>
           </Button>

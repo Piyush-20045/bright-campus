@@ -1,8 +1,9 @@
-import Image from "next/image";
+"use client";
 import Link from "next/link";
-import { ArrowRight, CheckCircle, Play } from "lucide-react";
-
+import Image from "next/image";
+import { useState } from "react";
 import { Button } from "@/components/ui/button";
+import { ArrowRight, CheckCircle, Play } from "lucide-react";
 
 const highlights = [
   "Industry-ready programmes",
@@ -49,14 +50,16 @@ export default function AboutSection() {
 
         <div className="grid gap-5 sm:grid-cols-2">
           <VideoCard
-            image="/hero/2.avif"
+            image="/about/campus.avif"
             title="Campus Life"
             description="Explore student clubs, events, and learning spaces."
+            videoUrl="https://www.youtube.com/embed/P5sIw2tbjYQ?si=e57gknzCCvVw2g1O"
           />
           <VideoCard
-            image="/hero/3.avif"
+            image="/about/student-success.avif"
             title="Student Success"
             description="See how mentorship supports career growth."
+            videoUrl="https://www.youtube.com/embed/QuRupPh1kAU?si=3b5OS10oLzfWLBHX"
             className="sm:mt-10"
           />
         </div>
@@ -65,25 +68,45 @@ export default function AboutSection() {
   );
 }
 
-function VideoCard({ image, title, description, className = "" }) {
+function VideoCard({ image, title, description, videoUrl, className = "" }) {
+  const [isPlaying, setIsPlaying] = useState(false);
+  const iframeUrl = `${videoUrl}&autoplay=1`;
+
   return (
-    <div className={`overflow-hidden rounded-2xl border border-zinc-200 bg-white shadow-lg shadow-zinc-950/5 ${className}`}>
+    <div
+      className={`overflow-hidden rounded-2xl border border-zinc-200 bg-white shadow-lg shadow-zinc-950/5 ${className}`}
+    >
       <div className="relative aspect-4/3">
-        <Image
-          src={image}
-          alt={title}
-          fill
-          sizes="(max-width: 768px) 100vw, 25vw"
-          className="object-cover"
-        />
-        <div className="absolute inset-0 bg-linear-to-t from-zinc-950/70 via-zinc-950/10 to-transparent" />
-        <button
-          type="button"
-          aria-label={`Play ${title} video`}
-          className="absolute left-1/2 top-1/2 flex size-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 text-zinc-950 shadow-lg transition hover:scale-105"
-        >
-          <Play className="ml-1 size-6 fill-current" />
-        </button>
+        {isPlaying ? (
+          <iframe
+            src={iframeUrl}
+            title={title}
+            className="h-full w-full"
+            frameBorder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+          />
+        ) : (
+          <>
+            <Image
+              src={image}
+              alt={title}
+              fill
+              sizes="(max-width: 768px) 100vw, 25vw"
+              className="object-cover"
+            />
+            <div className="absolute inset-0 bg-linear-to-t from-zinc-950/60 via-zinc-950/10 to-transparent" />
+            <button
+              type="button"
+              aria-label={`Play ${title} video`}
+              className="absolute left-1/2 top-1/2 flex size-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 text-zinc-950 shadow-lg transition hover:scale-105"
+              onClick={() => setIsPlaying(true)}
+            >
+              <Play className="ml-1 size-6 fill-current" />
+            </button>
+          </>
+        )}
       </div>
 
       <div className="p-5">

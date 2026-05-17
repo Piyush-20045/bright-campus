@@ -5,6 +5,7 @@ import ProgrammesSection from "@/components/sections/programmes";
 import Testimonials from "@/components/sections/testimonials";
 import CTASection from "@/components/sections/cta";
 import Footer from "@/components/layouts/footer";
+import StickyButtons from "@/components/layouts/sticky-buttons";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
       <Testimonials />
       <CTASection />
       <Footer />
+      <StickyButtons />
     </>
   );
 }

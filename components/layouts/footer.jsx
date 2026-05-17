@@ -12,8 +12,9 @@ export default function Footer() {
           <div>
             <Link href="#home" className="inline-flex items-center">
               <Image
-                src="/logo0.png"
+                src="/logoo.png"
                 alt="BrightCampus logo"
+                loading="eager"
                 width={150}
                 height={60}
                 className="h-auto w-36"
@@ -33,7 +34,13 @@ export default function Footer() {
                   aria-label={item.label}
                   className="flex size-8 items-center justify-center rounded-lg bg-white text-xs font-semibold text-primary shadow-sm transition-all duration-300 hover:bg-teal-50 hover:text-teal-600 hover:scale-110 hover:shadow-lg"
                 >
-                  <img src={item.icon} alt={item.label} className="w-7" />
+                  <Image
+                    src={item.icon}
+                    alt={item.label}
+                    width={28}
+                    height={28}
+                    className="w-7"
+                  />
                 </Link>
               ))}
             </div>

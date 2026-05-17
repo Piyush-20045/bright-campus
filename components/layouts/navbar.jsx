@@ -35,8 +35,9 @@ export default function Navbar() {
           onClick={() => setIsOpen(false)}
         >
           <Image
-            src="/logo0.png"
+            src="/logoo.png"
             alt="BrightCampus logo"
+            loading="eager"
             width={140}
             height={140}
             className="rounded-lg"

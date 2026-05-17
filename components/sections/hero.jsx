@@ -1,5 +1,4 @@
 "use client";
-
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
@@ -10,7 +9,6 @@ import {
   Sparkles,
   Users,
 } from "lucide-react";
-
 import { Button } from "@/components/ui/button";
 
 const stats = [
@@ -54,7 +52,7 @@ export default function Hero() {
               asChild
               className="h-11 rounded-lg px-5 text-sm shadow-lg shadow-zinc-950/10"
             >
-              <Link href="#apply">
+              <Link href="#">
                 Apply Now
                 <ArrowRight className="size-4" />
               </Link>
@@ -64,7 +62,7 @@ export default function Hero() {
               variant="outline"
               className="h-11 rounded-lg border-zinc-200 bg-white/80 px-5 text-sm shadow-sm backdrop-blur"
             >
-              <Link href="#programs">Explore Programs</Link>
+              <Link href="#programmes">Explore Programs</Link>
             </Button>
           </div>
 

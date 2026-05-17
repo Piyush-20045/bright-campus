@@ -100,7 +100,7 @@ export default function Hero() {
             </div>
           </div>
 
-          <div className="absolute -left-2 top-8 max-w-52 rounded-xl border border-white/80 bg-white/90 p-4 shadow-xl shadow-zinc-950/10 backdrop-blur sm:-left-6">
+          <div className="absolute -left-2 top-8 max-w-52 rounded-xl border border-white/80 bg-white/90 p-1.5 px-2 md:p-4 shadow-xl shadow-zinc-950/10 backdrop-blur sm:-left-6">
             <div className="flex items-center gap-3">
               <span className="flex size-10 items-center justify-center rounded-lg bg-indigo-50 text-indigo-700">
                 <GraduationCap className="size-5" />
@@ -112,7 +112,7 @@ export default function Hero() {
             </div>
           </div>
 
-          <div className="absolute -right-2 bottom-24 max-w-56 rounded-xl border border-white/80 bg-white/90 p-4 shadow-xl shadow-zinc-950/10 backdrop-blur sm:-right-6">
+          <div className="absolute -right-2 bottom-24 max-w-56 rounded-xl border border-white/80 bg-white/90 p-1.5 px-2 md:p-4 shadow-xl shadow-zinc-950/10 backdrop-blur sm:-right-6">
             <div className="mb-3 flex items-center justify-between gap-4">
               <div className="flex items-center gap-2">
                 <span className="flex size-8 items-center justify-center rounded-lg bg-teal-50 text-teal-700">
@@ -129,7 +129,7 @@ export default function Hero() {
             </div>
           </div>
 
-          <div className="absolute bottom-5 left-1/2 flex w-[calc(100%-2rem)] -translate-x-1/2 items-center gap-3 rounded-xl border border-white/80 bg-zinc-950/90 p-4 text-white shadow-xl shadow-zinc-950/20 backdrop-blur">
+          <div className="absolute -bottom-5 left-1/2 flex w-[calc(100%-2rem)] -translate-x-1/2 items-center gap-3 rounded-xl border border-white/80 bg-zinc-950/90 p-1.5 px-2 sm:p-4 text-white shadow-xl shadow-zinc-950/20 backdrop-blur">
             <span className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-white/10">
               <Users className="size-5" />
             </span>
